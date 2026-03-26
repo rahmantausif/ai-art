@@ -1,0 +1,7 @@
+{
+  "prompt": "A hyper-realistic, high-detail wide shot of an ornate, bespoke suit hanging on a mannequin in a dusty, sunlit 19th-century tailor's workshop. The suit has been bizarrely tailored: the left sleeve is permanently crumpled into a dozen tiny, sharp pleats to fit around a specific pile of jagged gravel on the floor, and the jacket back has a literal wooden branch sewn into the lining to match a specific tree knot behind it. The craftsmanship is exquisite, but the garment is physically distorted and unwearable for any normal human shape. Cinematic lighting, shallow depth of field, 8k resolution, no text, no diagrams.",
+  "model": "Flux Pro 1.1",
+  "concept": "overfitting",
+  "metaphor": "A suit meticulously tailored to the 'noise' of a jagged rock pile and tree branch; it fits its specific training environment perfectly but fails to generalize to a human body.",
+  "publish_email": true
+}
